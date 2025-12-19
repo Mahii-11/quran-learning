@@ -42,7 +42,7 @@ export default function Achievements() {
               key={i}
               className="text-center overflow-hidden hover:shadow-lg transition-shadow border-primary/10"
             >
-              <div className="h-32 bg-gradient-to-b from-primary/10 to-transparent flex items-center justify-center pt-6">
+              <div className="h-32 bg-linear-to-b from-primary/10 to-transparent flex items-center justify-center pt-6">
                 <div className="h-20 w-20 rounded-full bg-white border-4 border-white shadow-md flex items-center justify-center overflow-hidden">
                   <span className="text-2xl font-bold text-primary">
                     {student.name.charAt(0)}
