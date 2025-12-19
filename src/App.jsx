@@ -10,6 +10,9 @@ import Courses from "./pages/Courses";
 import About from "./pages/About";
 import AskQuestion from "./pages/AskQuestion";
 import Quiz from "./pages/Quiz";
+import Achievements from "./pages/Achievements";
+import Contact from "./pages/Contact";
+import Gallery from "./pages/Galllery";
 
 const router = createBrowserRouter([
   {
@@ -37,6 +40,18 @@ const router = createBrowserRouter([
       {
         path: "/quiz",
         element: <Quiz />,
+      },
+      {
+        path: "/achievements",
+        element: <Achievements />,
+      },
+      {
+        path: "/contact",
+        element: <Contact />,
+      },
+      {
+        path: "/gallery",
+        element: <Gallery />,
       },
     ],
   },

@@ -3,7 +3,7 @@ import { Link, NavLink } from "react-router";
 import { NAVIGATION } from "../../lib/constants";
 import { Button } from "../ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "../ui/sheet";
-import { Menu, Phone, BookOpen, Moon } from "lucide-react";
+import { Menu, Phone, BookOpen } from "lucide-react";
 import { cn } from "../../lib/utils";
 
 export function Navbar() {
@@ -66,14 +66,6 @@ export function Navbar() {
 
         {/* Right Actions */}
         <div className="hidden md:flex items-center gap-4">
-          <Button
-            variant="ghost"
-            size="icon"
-            className="text-gray-500 hover:text-primary hover:bg-primary/5 rounded-full"
-          >
-            <Moon className="h-5 w-5" />
-          </Button>
-
           <Link to="/contact">
             <Button className="gap-2 bg-primary hover:bg-primary/90 text-white shadow-md rounded-md px-6 transition-all hover:shadow-lg hover:-translate-y-0.5">
               <Phone className="h-4 w-4" />
