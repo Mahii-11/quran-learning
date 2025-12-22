@@ -4,16 +4,26 @@ import { Textarea } from "../components/ui/textarea";
 import { Label } from "../components/ui/label";
 import { Card, CardContent } from "../components/ui/card";
 import { Mail, Phone, MapPin, Send } from "lucide-react";
+import patternBg from "../assets/bg.png";
 
 export default function Contact() {
   return (
     <>
-      <div className="w-full bg-primary py-16">
-        <div className="container mx-auto px-4 md:px-6 text-center text-primary-foreground">
-          <h1 className="text-4xl font-heading font-bold mb-4">Contact Us</h1>
-          <p className="text-lg opacity-90 max-w-2xl mx-auto">
+      <div className="relative w-full bg-primary py-20 overflow-hidden">
+        <div
+          className="absolute inset-0 opacity-10"
+          style={{
+            backgroundImage: `url(${patternBg})`,
+            backgroundSize: "300px",
+          }}
+        />
+        <div className="container mx-auto relative z-10 px-4 md:px-6 text-center">
+          <h1 className="text-4xl font-heading font-bold text-primary-foreground mb-4">
+            Contact Us
+          </h1>
+          <p className="text-lg text-primary-foreground/80 max-w-2xl mx-auto">
             We are here to help you start your journey. Reach out to us for any
-            queries or enrollment assistance.
+            queries or enrollment assistance
           </p>
         </div>
       </div>

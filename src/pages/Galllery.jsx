@@ -10,10 +10,8 @@ import { Card, CardContent } from "../components/ui/card";
 import { PlayCircle, Image as ImageIcon, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { getGallery } from "../service/api";
+import patternBg from "../assets/bg.png";
 
-// ======================
-// CONFIG
-// ======================
 const IMAGE_BASE_URL = "http://localhost:5050/courses";
 
 export default function Gallery() {
@@ -21,9 +19,6 @@ export default function Gallery() {
   const [galleryImages, setGalleryImages] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  // ======================
-  // FETCH GALLERY IMAGES
-  // ======================
   useEffect(() => {
     getGallery("courses")
       .then((data) => {
@@ -40,14 +35,21 @@ export default function Gallery() {
   return (
     <>
       {/* ================= HEADER ================= */}
-      <div className="w-full bg-primary/5 py-12">
-        <div className="container mx-auto px-4 md:px-6">
-          <h1 className="text-4xl font-heading font-bold text-primary mb-4">
+      <div className="relative w-full bg-primary py-20 overflow-hidden">
+        <div
+          className="absolute inset-0 opacity-10"
+          style={{
+            backgroundImage: `url(${patternBg})`,
+            backgroundSize: "300px",
+          }}
+        />
+        <div className="container mx-auto relative z-10 px-4 md:px-6 text-center">
+          <h1 className="text-4xl font-heading font-bold text-primary-foreground mb-4">
             Media Gallery
           </h1>
-          <p className="text-lg text-muted-foreground max-w-2xl">
+          <p className="text-lg text-primary-foreground/80 max-w-2xl mx-auto">
             Witness the progress of our students and the vibrant activities at
-            our academy.
+            our academy
           </p>
         </div>
       </div>
